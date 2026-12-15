@@ -1,0 +1,27 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_budget_filter (test_recommender.RecommenderTests.test_budget_filter) ... ok
+test_empty_csv (test_recommender.RecommenderTests.test_empty_csv) ... ok
+test_impossible_budget (test_recommender.RecommenderTests.test_impossible_budget) ... ok
+test_missing_column (test_recommender.RecommenderTests.test_missing_column) ... ok
+test_no_matching_allergen_is_safe (test_recommender.RecommenderTests.test_no_matching_allergen_is_safe) ... /mnt/data/restaurant_menu_recommender/tests/test_recommender.py:46: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  self.assertFalse(result.allergens.fillna("").str.lower().str.contains(r"(^|;)nuts(;|$)", regex=True).any())
+ok
+test_nut_allergen_exclusion (test_recommender.RecommenderTests.test_nut_allergen_exclusion) ... ok
+test_over_budget_combo_rejected (test_recommender.RecommenderTests.test_over_budget_combo_rejected) ... ok
+test_unknown_ai_id_rejected (test_recommender.RecommenderTests.test_unknown_ai_id_rejected) ... ok
+test_valid_sample (test_recommender.RecommenderTests.test_valid_sample) ... ok
+test_vegetarian_filter (test_recommender.RecommenderTests.test_vegetarian_filter) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.024s
+
+OK

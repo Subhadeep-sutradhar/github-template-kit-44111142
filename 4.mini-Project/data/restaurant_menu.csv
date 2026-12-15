@@ -1,0 +1,61 @@
+item_id,dish_name,cuisine,veg,spice_level,price,allergens
+D001,Masala Dosa,South Indian,Yes,2,120,none
+D002,Plain Dosa,South Indian,Yes,1,80,none
+D003,Rava Dosa,South Indian,Yes,2,110,none
+D004,Paneer Dosa,South Indian,Yes,3,160,dairy
+D005,Idli Sambar,South Indian,Yes,1,70,none
+D006,Medu Vada,South Indian,Yes,2,75,none
+D007,Pongal,South Indian,Yes,1,95,dairy
+D008,Uttapam,South Indian,Yes,2,115,none
+D009,Veg Biryani,Indian,Yes,3,180,none
+D010,Chicken Biryani,Indian,No,4,240,none
+D011,Paneer Butter Masala,North Indian,Yes,3,210,dairy
+D012,Dal Tadka,North Indian,Yes,2,150,none
+D013,Butter Naan,North Indian,Yes,1,55,dairy
+D014,Tandoori Roti,North Indian,Yes,1,35,wheat
+D015,Chole Bhature,North Indian,Yes,3,170,wheat
+D016,Aloo Paratha,North Indian,Yes,2,100,wheat;dairy
+D017,Chicken Tikka,North Indian,No,4,220,dairy
+D018,Fish Curry,Indian,No,3,230,fish
+D019,Veg Fried Rice,Chinese,Yes,2,150,soy
+D020,Chicken Fried Rice,Chinese,No,3,190,soy
+D021,Veg Hakka Noodles,Chinese,Yes,3,160,wheat;soy
+D022,Chilli Paneer,Chinese,Yes,4,190,soy;dairy
+D023,Gobi Manchurian,Chinese,Yes,4,170,soy
+D024,Spring Rolls,Chinese,Yes,2,130,wheat;soy
+D025,Chicken Manchurian,Chinese,No,4,210,soy
+D026,Veg Momos,Tibetan,Yes,2,120,wheat
+D027,Chicken Momos,Tibetan,No,3,150,wheat
+D028,Paneer Momos,Tibetan,Yes,2,145,wheat;dairy
+D029,Margherita Pizza,Italian,Yes,1,220,wheat;dairy
+D030,Farmhouse Pizza,Italian,Yes,2,280,wheat;dairy
+D031,Pasta Alfredo,Italian,Yes,2,230,wheat;dairy
+D032,Arrabbiata Pasta,Italian,Yes,4,210,wheat
+D033,Grilled Chicken Sandwich,Continental,No,2,180,wheat
+D034,Veg Club Sandwich,Continental,Yes,1,160,wheat;dairy
+D035,French Fries,Continental,Yes,1,90,none
+D036,Greek Salad,Mediterranean,Yes,1,170,dairy
+D037,Falafel Wrap,Mediterranean,Yes,2,190,wheat;sesame
+D038,Hummus Plate,Mediterranean,Yes,1,140,sesame
+D039,Chicken Shawarma,Middle Eastern,No,3,210,wheat
+D040,Veg Shawarma,Middle Eastern,Yes,2,180,wheat
+D041,Tomato Soup,Continental,Yes,1,85,none
+D042,Sweet Corn Soup,Chinese,Yes,1,95,none
+D043,Hot and Sour Soup,Chinese,Yes,3,105,soy
+D044,Mushroom Soup,Continental,Yes,1,115,dairy
+D045,Gulab Jamun,Dessert,Yes,1,80,dairy
+D046,Fruit Salad,Dessert,Yes,1,100,none
+D047,Chocolate Brownie,Dessert,Yes,2,130,wheat;dairy
+D048,Vanilla Ice Cream,Dessert,Yes,1,90,dairy
+D049,Lemon Iced Tea,Beverage,Yes,1,70,none
+D050,Fresh Lime Soda,Beverage,Yes,1,60,none
+D051,Mango Lassi,Beverage,Yes,1,110,dairy
+D052,Cold Coffee,Beverage,Yes,1,120,dairy
+D053,Prawn Masala,Indian,No,4,260,shellfish
+D054,Egg Fried Rice,Chinese,No,2,175,egg;soy
+D055,Egg Curry,Indian,No,3,160,egg
+D056,Kadai Paneer,North Indian,Yes,4,220,dairy
+D057,Veg Pulao,Indian,Yes,1,145,none
+D058,Rasam Rice,South Indian,Yes,2,100,none
+D059,Curd Rice,South Indian,Yes,1,90,dairy
+D060,Pepper Chicken,Indian,No,5,230,none
