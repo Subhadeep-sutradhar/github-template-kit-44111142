@@ -1,6 +1,7 @@
 # Restaurant Menu Recommender — AI-08
 #app url
 https://app-template-kit-44111142-unwkkzysfrckhbff2i2ajc.streamlit.app/
+
 A Streamlit application that recommends up to three dishes and a main + side combo based on a customer's taste, diet and budget. Recommendations are restricted to the uploaded CSV menu.
 
 ## Problem statement
