@@ -1,3 +1,4 @@
+
 """Streamlit UI for the Restaurant Menu Recommender (AI-08)."""
 from pathlib import Path
 import json
@@ -27,7 +28,7 @@ with st.sidebar:
     st.divider()
     st.subheader("API configuration")
     st.caption("Add GROQ_API_KEY to .env locally or Streamlit Community Cloud → App settings → Secrets.")
-    model_name = st.text_input("Groq model", value="llama-3.3-70b-versatile")
+    model_name = st.text_input("Groq model", value="openai/gpt-oss-120b")
 
 try:
     if uploaded is not None:
@@ -104,11 +105,22 @@ if st.button("Find my dishes", type="primary", use_container_width=True):
     budget = min(float(manual_budget), float(preferences.get("budget", manual_budget))) if preferences.get("budget") is not None else float(manual_budget)
     spice = min(int(manual_spice), int(preferences.get("spice_level", manual_spice) or manual_spice))
     cuisine = manual_cuisine if manual_cuisine != "Any" else preferences.get("cuisine", "Any")
-    preferences.update({"diet": diet, "budget": budget, "spice_level": spice, "cuisine": cuisine,
-                        "excluded_allergens": excluded_allergens})
+    preferences.update({
+        "diet": diet,
+        "budget": budget,
+        "spice_level": spice,
+        "cuisine": cuisine,
+        "excluded_allergens": excluded_allergens
+    })
 
-    eligible = filter_menu(menu, diet=diet, budget=budget, spice_level=spice,
-                           cuisine=cuisine, excluded_allergens=excluded_allergens)
+    eligible = filter_menu(
+        menu,
+        diet=diet,
+        budget=budget,
+        spice_level=spice,
+        cuisine=cuisine,
+        excluded_allergens=excluded_allergens
+    )
     st.session_state["preferences"] = preferences
     st.session_state["eligible"] = eligible
 
@@ -172,5 +184,7 @@ if st.button("Find my dishes", type="primary", use_container_width=True):
     else:
         st.info("No verified main + side combination fits within the selected budget.")
 
-    st.caption("Responsible AI: allergen information is taken only from the uploaded menu file. "
-               "Please confirm ingredients and cross-contact risks directly with the restaurant.")
+    st.caption(
+        "Responsible AI: allergen information is taken only from the uploaded menu file. "
+        "Please confirm ingredients and cross-contact risks directly with the restaurant."
+    )
