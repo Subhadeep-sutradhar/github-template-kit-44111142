@@ -1,5 +1,7 @@
 # 3-productivity
 Add your files here. Delete this note when you add your first file.
+
+
 Dear Hiring Team,
 
 I hope this email finds you well.
@@ -14,8 +16,12 @@ I have attached my updated resume for your kind consideration. I would appreciat
 
 Thank you for your time and consideration. I look forward to hearing from you.
 
-Best regards,  
+Best regards,
+
 vikramadditya
+
 8765432195
+
 chakrabartisubham@gmail.com
+
 https://www.linkedin.com/in/your-full-name/
